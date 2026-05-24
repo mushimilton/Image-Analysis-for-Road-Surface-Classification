@@ -24,7 +24,7 @@ The model correctly classified 14,121 of 14,483 paved images and 14,246 of 14,68
 
 ## Dataset
 
-The dataset is derived from a publicly available [crowdsourced street view dataset for Africa](https://www.nature.com/articles/s41597-025-04317-y) (Zhou et al., 2025), originally containing 200,000 Mapillary images annotated by three domain experts (Fleiss' Kappa = 0.995).
+The dataset is derived from a publicly available [crowdsourced street view dataset for Africa](https://www.nature.com/articles/s41597-025-05153-y#Sec11) (Zhou et al., 2025), originally containing 200,000 Mapillary images annotated by three domain experts (Fleiss' Kappa = 0.995).
 
 - **Classes retained:** Paved, Unpaved (Unknown class excluded)
 - **Total images:** 194,426 (96,549 paved · 97,877 unpaved)
