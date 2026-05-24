@@ -7,7 +7,7 @@ Honours Project, 2026
 
 ## Overview
 
-This project replicates and extends the CNN-based road surface classifier proposed by [Pereira et al. (2018)](https://ieeexplore.ieee.org/document/8614363), applying it to a large-scale crowdsourced African street view dataset. The model performs binary classification of road images into **Paved** and **Unpaved** categories, achieving **97.26% test accuracy** across 29,166 held-out images spanning multiple countries and surface types.
+This project replicates and extends the CNN-based road surface classifier proposed by [Pereira et al. (2018)](https://ieeexplore.ieee.org/document/8541284), applying it to a large-scale crowdsourced African street view dataset. The model performs binary classification of road images into **Paved** and **Unpaved** categories, achieving **97.26% test accuracy** across 29,166 held-out images spanning multiple countries and surface types.
 
 ---
 
