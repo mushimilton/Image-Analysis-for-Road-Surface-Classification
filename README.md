@@ -75,7 +75,7 @@ The CNN follows the VGG-style architecture of Pereira et al. (2018), consisting 
 ├── model.py          # CNN architecture definition
 ├── train.py          # Training script
 ├── test.py           # Evaluation and metrics script
-├── split/            # Dataset root (not included — see Dataset section)
+├── split/            # Dataset root (not included - see Dataset section)
 │   ├── train/
 │   │   ├── paved/
 │   │   └── unpaved/
